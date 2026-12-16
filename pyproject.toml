@@ -1,0 +1,11 @@
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+# Pyflakes (F), a subset of pycodestyle (E), and import sorting (I).
+select = ["E", "F", "I"]
+ignore = ["E501"]   # long lines are fine in this project
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

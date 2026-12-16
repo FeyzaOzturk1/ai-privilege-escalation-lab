@@ -1,0 +1,2 @@
+# Runtime dependencies for the analysis / reproduction pipeline.
+matplotlib>=3.7

@@ -1,0 +1,10 @@
+services:
+  reproduce:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    # Mount the repo so regenerated results.csv / results.md / figure land back
+    # in your working tree.
+    volumes:
+      - ..:/app
+    command: ["python", "src/reproduce.py"]

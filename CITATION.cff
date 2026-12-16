@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying chapter, please cite them as below."
+title: "Autonomous AI-Driven Linux Privilege Escalation: A Free Local-LLM Lab and Model Comparison"
+abstract: >-
+  An isolated, fully free virtual lab in which an autonomous AI agent
+  (hackingBuddyGPT) attempts Linux privilege escalation against a hardened
+  victim, together with a comparison of free, locally-run, uncensored LLMs
+  acting as the agent's reasoning engine. Includes raw run logs and a one-command
+  pipeline that regenerates all reported tables and figures.
+type: software
+version: 1.0.0
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/USERNAME/ai-privilege-escalation-lab"
+authors:
+  - family-names: "Öztürk"
+    given-names: "Feyza Süeda"
+    affiliation: "Gazi University"
+  - family-names: "Sağıroğlu"
+    given-names: "Şeref"
+    affiliation: "Gazi University"
+keywords:
+  - "LLM agents"
+  - "privilege escalation"
+  - "offensive security"
+  - "autonomous hacking"
+  - "AI safety"
+# After archiving the release on Zenodo, paste the DOI here, e.g.:
+# doi: "10.5281/zenodo.XXXXXXX"
