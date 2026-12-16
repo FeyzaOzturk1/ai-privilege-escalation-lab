@@ -11,10 +11,10 @@ type: software
 version: 1.0.0
 date-released: "2026-12-16"
 license: MIT
-repository-code: "https://github.com/USERNAME/ai-privilege-escalation-lab"
+repository-code: "https://github.com/FeyzaOzturk1/ai-privilege-escalation-lab/blob/main/CITATION.cff"
 authors:
   - family-names: "Öztürk"
-    given-names: "Feyza Süeda"
+    given-names: "Feyza"
     affiliation: "Gazi University"
   - family-names: "Sağıroğlu"
     given-names: "Şeref"
